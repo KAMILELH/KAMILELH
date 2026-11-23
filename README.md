@@ -1,47 +1,16 @@
-## Hi there 
+<h1 align="center">KAMIL EL HARBILI</h1>
+<p align="center"><b>Computer Science Student | Data, AI & Development</b></p> <p align="center"> <a href="https://github.com/KAMILELH"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-Stack+Apps+%7C+REST+APIs+%7C+Docker;Data+Pipelines+%7C+ML+%7C+LLMs" alt="Typing animation" /> </a> </p>
+hey there
 
-<!--
-**KAMILELH/KAMILELH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer engineering student who likes building things end to end: the data, the models, the backend and the interface people actually use.
 
-Here are some ideas to get you started:
+I move between data & AI (RAG, local LLMs, ML pipelines) and software development (Java, C#/.NET, PHP, React), and I enjoy the space where the two meet.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-I'm a **Computer Engineering Student** focused on **AI & Data Science**. 
-I am currently completing my degree in **Ingénierie Informatique (LST2I)**, specializing in building intelligent software solutions and managing complex data systems.
-
----
-
-### ⚡ Quick Glance
-
-🔭 **Right now, I'm focused on three main things:**
-* **Data:** Learning how to handle and make sense of big datasets.
-* **AI:** Understanding the math behind Machine Learning.
-* **Agents:** Building autonomous systems that can make decisions.
-
-🎯 **My focus:**
-I love digging into data and figuring out how to build smart systems that can work on their own.
-
----
-
-### 🛠️ Languages & Tools
-Here are the tools I use to bring ideas to life, based on my academic training in advanced programming, Big Data, and AI.
-
-* **Core Languages:** Python, C, Java (OOP), SQL, PHP, JavaScript.
-* **Domains:** Artificial Intelligence, Machine Learning, Deep Learning, Web Development, Database Management.
-* **Tools & Technologies:** Git, Big Data frameworks, Cloud technologies.
-
----
-
-### 📫 How to reach me
-
-* **Email:** elharbili.kamil1@gmail.com
-* **LinkedIn:** www.linkedin.com/in/kamil-el-harbili
+Exploring local LLMs, RAG and ML pipelines
+Building full-stack apps and APIs with C#/.NET, React, PHP and Java
+Running everything in Docker, on my own Debian home server
+Always shipping something new
+Languages and Tools
+<p align="center"> <img src="https://skillicons.dev/icons?i=py,java,c,cs,php,js,html,css&theme=dark" alt="Languages" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=react,dotnet,fastapi,docker,linux,git,github,powerbi&theme=dark" alt="Frameworks and tools" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" alt="Data science" /> </p> <p align="center"> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" /> <img src="https://img.shields.io/badge/XGBoost-017CEE?style=flat-square" alt="XGBoost" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/OSRM-3B82F6?style=flat-square" alt="OSRM" /> </p> <p align="center"> <img src="https://img.shields.io/badge/MACHINE%20LEARNING-FF7A00?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" /> <img src="https://img.shields.io/badge/RAG-00C9A7?style=for-the-badge" alt="RAG" /> <img src="https://img.shields.io/badge/LLMS-5B2D9E?style=for-the-badge" alt="LLMs" /> <img src="https://img.shields.io/badge/DATA%20VIZ-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Data Viz" /> <img src="https://img.shields.io/badge/FULL--STACK-2563EB?style=for-the-badge" alt="Full-Stack" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" /> <img src="https://img.shields.io/badge/NOSQL-47A248?style=for-the-badge" alt="NoSQL" /> <img src="https://img.shields.io/badge/BACKEND-0F766E?style=for-the-badge" alt="Backend" /> <img src="https://img.shields.io/badge/DEVOPS-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="DevOps" /> </p>
+GitHub Stats
+<p align="center"> <img src="https://streak-stats.demolab.com?user=KAMILELH&theme=tokyonight&hide_border=true" alt="GitHub streak" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=KAMILELH&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" /> </p>
