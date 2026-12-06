@@ -17,9 +17,6 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=kamilelh&theme=github-dark&mode=dark" alt="EL HARBILI KAMIL's GitHub Trophies" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kamilelh&theme=github-dark&mode=dark" alt="kamilelh's Activity Graph" />
-</p>
 
 ## 🛠️ Languages & Tools
 
