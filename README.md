@@ -1,16 +1,53 @@
-<h1 align="center">KAMIL EL HARBILI</h1>
-<p align="center"><b>Computer Science Student | Data, AI & Development</b></p> <p align="center"> <a href="https://github.com/KAMILELH"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-Stack+Apps+%7C+REST+APIs+%7C+Docker;Data+Pipelines+%7C+ML+%7C+LLMs" alt="Typing animation" /> </a> </p>
-hey there
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm EL HARBILI KAMIL</h1>
 
-I'm a computer engineering student who likes building things end to end: the data, the models, the backend and the interface people actually use.
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-I move between data & AI (RAG, local LLMs, ML pipelines) and software development (Java, C#/.NET, PHP, React), and I enjoy the space where the two meet.
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-Exploring local LLMs, RAG and ML pipelines
-Building full-stack apps and APIs with C#/.NET, React, PHP and Java
-Running everything in Docker, on my own Debian home server
-Always shipping something new
-Languages and Tools
-<p align="center"> <img src="https://skillicons.dev/icons?i=py,java,c,cs,php,js,html,css&theme=dark" alt="Languages" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=react,dotnet,fastapi,docker,linux,git,github,powerbi&theme=dark" alt="Frameworks and tools" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" alt="Data science" /> </p> <p align="center"> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" /> <img src="https://img.shields.io/badge/XGBoost-017CEE?style=flat-square" alt="XGBoost" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/OSRM-3B82F6?style=flat-square" alt="OSRM" /> </p> <p align="center"> <img src="https://img.shields.io/badge/MACHINE%20LEARNING-FF7A00?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" /> <img src="https://img.shields.io/badge/RAG-00C9A7?style=for-the-badge" alt="RAG" /> <img src="https://img.shields.io/badge/LLMS-5B2D9E?style=for-the-badge" alt="LLMs" /> <img src="https://img.shields.io/badge/DATA%20VIZ-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Data Viz" /> <img src="https://img.shields.io/badge/FULL--STACK-2563EB?style=for-the-badge" alt="Full-Stack" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" /> <img src="https://img.shields.io/badge/NOSQL-47A248?style=for-the-badge" alt="NoSQL" /> <img src="https://img.shields.io/badge/BACKEND-0F766E?style=for-the-badge" alt="Backend" /> <img src="https://img.shields.io/badge/DEVOPS-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="DevOps" /> </p>
-GitHub Stats
-<p align="center"> <img src="https://streak-stats.demolab.com?user=KAMILELH&theme=tokyonight&hide_border=true" alt="GitHub streak" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=KAMILELH&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" /> </p>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kamilelh"><img src="https://www.gitskins.com/api/section/stats?username=kamilelh&theme=github-dark&mode=dark" alt="kamilelh's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=kamilelh&theme=nightowl&hide_border=true&cache_seconds=86400" alt="kamilelh's GitHub Streak"  />
+</p>
+
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=kamilelh&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=kamilelh&theme=github-dark&mode=dark" alt="EL HARBILI KAMIL's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kamilelh&theme=github-dark&mode=dark" alt="kamilelh's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20EL%20HARBILI%20KAMIL" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<div align="center">
+  <!---->
+</div>
+
+<p align="center"><sub>EL HARBILI KAMIL</sub></p>
+
+<p align="center"><sub>EL HARBILI KAMIL · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kamilelh">GitSkins</a></sub></p>
