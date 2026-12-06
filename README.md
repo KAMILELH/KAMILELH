@@ -1,10 +1,9 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm EL HARBILI KAMIL</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif"  alt="Banner" 
-  style="display: block !important; margin-left: auto !important; margin-right: auto !important; width: 80%;" />
-
+<h1 align="center">EL HARBILI KAMIL</h1>
+<p align="center">
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="80%" />
+</p>
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>Computer engineering student specialized in Data Science & AI</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
